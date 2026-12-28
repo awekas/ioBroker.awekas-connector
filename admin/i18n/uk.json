@@ -1,0 +1,16 @@
+{
+    "apiKey": "API-ключ AWEKAS",
+    "interval": "Інтервал запиту (секунди)",
+    "intervalHelp": "Щонайменше 60 секунд",
+    "keyHelp": "API-ключ можна знайти на https://my.awekas.at. Він зберігається в зашифрованому вигляді.",
+    "language": "Мова",
+    "languageDe": "Німецька",
+    "languageEn": "Англійська",
+    "languageEs": "Іспанська",
+    "languageFr": "Французька",
+    "languageHelp": "Мова тексту прогнозу та напрямку вітру",
+    "languageIt": "Італійська",
+    "languageNl": "Нідерландська",
+    "languagePl": "Польська",
+    "languageSystem": "Мова системи"
+}

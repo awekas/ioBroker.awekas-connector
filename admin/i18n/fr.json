@@ -1,0 +1,16 @@
+{
+    "apiKey": "Clé API AWEKAS",
+    "interval": "Intervalle de requête (secondes)",
+    "intervalHelp": "Au moins 60 secondes",
+    "keyHelp": "Vous trouverez la clé API sur https://my.awekas.at. Elle est stockée chiffrée.",
+    "language": "Langue",
+    "languageDe": "Allemand",
+    "languageEn": "Anglais",
+    "languageEs": "Espagnol",
+    "languageFr": "Français",
+    "languageHelp": "Langue du texte de prévision et de la direction du vent",
+    "languageIt": "Italien",
+    "languageNl": "Néerlandais",
+    "languagePl": "Polonais",
+    "languageSystem": "Langue du système"
+}

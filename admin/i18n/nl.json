@@ -1,0 +1,16 @@
+{
+    "apiKey": "AWEKAS API-sleutel",
+    "interval": "Opvraaginterval (seconden)",
+    "intervalHelp": "Minimaal 60 seconden",
+    "keyHelp": "De API-sleutel vindt u op https://my.awekas.at. Hij wordt versleuteld opgeslagen.",
+    "language": "Taal",
+    "languageDe": "Duits",
+    "languageEn": "Engels",
+    "languageEs": "Spaans",
+    "languageFr": "Frans",
+    "languageHelp": "Taal voor voorspellingstekst en windrichting",
+    "languageIt": "Italiaans",
+    "languageNl": "Nederlands",
+    "languagePl": "Pools",
+    "languageSystem": "Systeemtaal"
+}
