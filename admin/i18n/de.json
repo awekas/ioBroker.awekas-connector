@@ -1,0 +1,16 @@
+{
+    "apiKey": "AWEKAS API-Schlüssel",
+    "interval": "Abfrageintervall (Sekunden)",
+    "intervalHelp": "Mindestens 60 Sekunden",
+    "keyHelp": "Den API-Schlüssel finden Sie unter https://my.awekas.at. Er wird verschlüsselt gespeichert.",
+    "language": "Sprache",
+    "languageDe": "Deutsch",
+    "languageEn": "Englisch",
+    "languageEs": "Spanisch",
+    "languageFr": "Französisch",
+    "languageHelp": "Sprache für Vorhersagetext und Windrichtung",
+    "languageIt": "Italienisch",
+    "languageNl": "Niederländisch",
+    "languagePl": "Polnisch",
+    "languageSystem": "Systemsprache"
+}
